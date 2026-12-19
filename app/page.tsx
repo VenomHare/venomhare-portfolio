@@ -141,7 +141,7 @@ export default function Home() {
                       B.Sc. in Information Technology
                     </h3>
                     <p className="font-mono-ui" style={{ color: "var(--accent)", fontSize: "0.8125rem", margin: "0.25rem 0 1rem" }}>
-                      KM Agrawal College, Kalyan · Mar 2024 – May 2026
+                      University of Mumbai · Mar 2024 – May 2026
                     </p>
                     <p className="philosophy-card-body font-mono-ui" style={{ paddingLeft: 0 }}>
                       Focused on database systems, software engineering principles, and core IT infrastructure.
@@ -160,11 +160,53 @@ export default function Home() {
                     <p className="philosophy-card-body font-mono-ui" style={{ paddingLeft: 0 }}>
                       Intensive training in system design, MERN stack, Docker, Kubernetes, CI/CD, Redis caching, and message queues like Kafka.
                     </p>
+                    <a href="/cohort-certificate.pdf" target="_blank" rel="noopener noreferrer" className="contribution-link font-mono-ui">
+                      View cohort certificate ↗
+                    </a>
                   </div>
                 </div>
               </div>
             </div>
 
+          </div>
+        </AnimatedSection>
+
+        {/* Experience Section */}
+        <AnimatedSection id="experience" className="section-padding border-top">
+          <div className="container">
+            <p className="section-label font-mono-ui">// Experience</p>
+            <h2 className="section-title italic">Where I&apos;ve Worked</h2>
+
+            <div className="project-card">
+              <div className="project-card-header">
+                <div>
+                  <h3 className="project-title" style={{ fontSize: "1.75rem" }}>
+                    Full Stack Development Intern
+                  </h3>
+                  <p className="font-mono-ui" style={{ color: "var(--accent)", marginTop: "0.5rem" }}>
+                    Nexvia Technologies · Oct 2026 – Nov 2026
+                  </p>
+                </div>
+              </div>
+              <ul className="contribution-list font-mono-ui">
+                <li>Gained hands-on experience with multi-vendor e-commerce architecture, Razorpay payment integration, and vendor management workflows.</li>
+                <li>Learned real-time collaboration concepts using Yjs, WebSockets, and Tiptap, including shared document state and synchronization.</li>
+                <li>Worked with MongoDB, Mongoose, Express.js, and Next.js across two full-stack projects.</li>
+              </ul>
+              <a href="/nexvia_certificate.pdf" target="_blank" rel="noopener noreferrer" className="contribution-link font-mono-ui">
+                View internship certificate ↗
+              </a>
+              <div className="project-tags" style={{ marginTop: "1.5rem" }}>
+                <span className="project-tag font-mono-ui">MongoDB</span>
+                <span className="project-tag font-mono-ui">Mongoose</span>
+                <span className="project-tag font-mono-ui">Express.js</span>
+                <span className="project-tag font-mono-ui">Next.js</span>
+                <span className="project-tag font-mono-ui">Razorpay</span>
+                <span className="project-tag font-mono-ui">Yjs</span>
+                <span className="project-tag font-mono-ui">WebSockets</span>
+                <span className="project-tag font-mono-ui">Tiptap</span>
+              </div>
+            </div>
           </div>
         </AnimatedSection>
 
@@ -175,6 +217,62 @@ export default function Home() {
             <h2 className="section-title italic">Things I&apos;ve Built</h2>
             
             <div className="section-grid-2 gap-8">
+              {/* Marketly */}
+              <div className="project-card featured-card">
+                <div className="project-card-header">
+                  <h3 className="project-title">Marketly</h3>
+                  <a
+                    href="https://github.com/VenomHare/marketly"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="project-link"
+                    aria-label="Marketly on GitHub"
+                  >
+                    ↗
+                  </a>
+                </div>
+                <p className="project-desc font-mono-ui">
+                  A multi-vendor marketplace with customer shopping, checkout, order tracking, and returns, alongside vendor onboarding, marketplace operations, and admin analytics. Razorpay payments and webhooks are integrated; seller payouts are simulated.
+                </p>
+                <div className="project-tags">
+                  <span className="project-tag font-mono-ui">React</span>
+                  <span className="project-tag font-mono-ui">Vite</span>
+                  <span className="project-tag font-mono-ui">Express.js</span>
+                  <span className="project-tag font-mono-ui">MongoDB</span>
+                  <span className="project-tag font-mono-ui">Mongoose</span>
+                  <span className="project-tag font-mono-ui">Razorpay</span>
+                </div>
+              </div>
+
+              {/* Conflux */}
+              <div className="project-card featured-card">
+                <div className="project-card-header">
+                  <h3 className="project-title">Conflux</h3>
+                  <a
+                    href="https://github.com/VenomHare/conflux"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="project-link"
+                    aria-label="Conflux on GitHub"
+                  >
+                    ↗
+                  </a>
+                </div>
+                <p className="project-desc font-mono-ui">
+                  A real-time collaborative workspace with shared pages, rich-text editing, live cursors and presence, threaded comments, and document history with restore. Updates persist in PostgreSQL with Redis caching; live collaboration currently requires one WebSocket process.
+                </p>
+                <div className="project-tags">
+                  <span className="project-tag font-mono-ui">Next.js</span>
+                  <span className="project-tag font-mono-ui">TypeScript</span>
+                  <span className="project-tag font-mono-ui">Tiptap</span>
+                  <span className="project-tag font-mono-ui">Yjs</span>
+                  <span className="project-tag font-mono-ui">WebSockets</span>
+                  <span className="project-tag font-mono-ui">PostgreSQL</span>
+                  <span className="project-tag font-mono-ui">Prisma</span>
+                  <span className="project-tag font-mono-ui">Redis</span>
+                </div>
+              </div>
+
               {/* Featured Card 1 - DraftMyMail */}
               <div className="project-card featured-card">
                 <div className="project-card-header">
@@ -224,6 +322,50 @@ export default function Home() {
                   <span className="project-tag font-mono-ui">JWT</span>
                 </div>
               </div>
+
+              {/* Harness CLI */}
+              <div className="project-card featured-card">
+                <div className="project-card-header">
+                  <h3 className="project-title">Harness CLI</h3>
+                  <a
+                    href="https://github.com/VenomHare/harness-cli"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="project-link"
+                    aria-label="Harness CLI on GitHub"
+                  >
+                    ↗
+                  </a>
+                </div>
+                <p className="project-desc font-mono-ui">
+                  A self-evolving terminal-based AI agent built with an Ink and React TUI. Designed to execute tasks and extend its own capabilities; built in two afternoons without vibe coding.
+                </p>
+                <div className="project-tags">
+                  <span className="project-tag font-mono-ui">AI Agents</span>
+                  <span className="project-tag font-mono-ui">Ink</span>
+                  <span className="project-tag font-mono-ui">React TUI</span>
+                  <span className="project-tag font-mono-ui">TypeScript</span>
+                </div>
+              </div>
+
+              {/* DriftLab */}
+              <div className="project-card featured-card">
+                <div className="project-card-header">
+                  <h3 className="project-title">DriftLab</h3>
+                </div>
+                <p className="project-desc font-mono-ui">
+                  An AI agent security and adversarial testing platform that demonstrates prompt injection and malicious tool interactions, and tests ArmorIQ policy enforcement.
+                </p>
+                <div className="project-tags">
+                  <span className="project-tag font-mono-ui">TypeScript</span>
+                  <span className="project-tag font-mono-ui">Node.js</span>
+                  <span className="project-tag font-mono-ui">MCP</span>
+                  <span className="project-tag font-mono-ui">ArmorIQ</span>
+                  <span className="project-tag font-mono-ui">Ink</span>
+                  <span className="project-tag font-mono-ui">SQLite</span>
+                  <span className="project-tag font-mono-ui">Flow State Hackathon</span>
+                </div>
+              </div>
             </div>
 
             {/* Smaller Secondary Card */}
@@ -251,6 +393,7 @@ export default function Home() {
                 </div>
               </div>
             </div>
+
           </div>
         </AnimatedSection>
 
@@ -361,7 +504,7 @@ export default function Home() {
             </div>
 
             <div style={{ marginTop: "3rem" }}>
-              <CtaButton href="/SarthakFullStackResume.pdf" download={true}>
+              <CtaButton href="/Sarthak_Resume.pdf" download={true}>
                 Download Resume
               </CtaButton>
             </div>

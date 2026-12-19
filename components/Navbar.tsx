@@ -10,6 +10,7 @@ export default function Navbar() {
 
   const navLinks = [
     { label: "Work", href: "#work" },
+    { label: "Experience", href: "#experience" },
     { label: "Skills", href: "#skills" },
     { label: "Open Source", href: "#open-source" },
     { label: "Contact", href: "#contact" },
@@ -30,7 +31,7 @@ export default function Navbar() {
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ["hero", "work", "skills", "open-source", "contact"];
+      const sections = ["hero", "work", "experience", "skills", "open-source", "contact"];
       const scrollPos = window.scrollY + 100; // Offset for active highlight trigger
 
       for (const section of sections) {
